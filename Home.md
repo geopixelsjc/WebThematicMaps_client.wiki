@@ -9,7 +9,7 @@ Execute o Microsoft SQL Server Management Studio
 Criar banco de dados.
 
 Selecione banco de dados e com o botão direito Criar Novo Banco de Dados
-![](Bira_Note/D:/geopixel/saosebastiao/telas/novobanco.png)
+![](Bira-Note/D:/geopixel/saosebastiao/telas/novobanco.png)
 
 
 
